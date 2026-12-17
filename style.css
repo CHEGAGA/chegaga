@@ -1,13 +1,13 @@
 @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700;800&family=Roboto:wght@300;400;500;700;900&display=swap');
 
 :root {
-  --color-light: #f8fafc;       /* crisp pearl ivory background */
-  --color-sand: #e2e8f0;        /* cool slate mist tone */
-  --color-terracotta: #0f766e;  /* deep Sahara emerald teal */
-  --color-ochre: #115e59;       /* dark emerald hover */
-  --color-gold: #d4a017;        /* burnished camel gold */
-  --color-stone: #0f172a;       /* midnight desert navy */
-  --color-oasis: #0284c7;       /* oasis sky blue */
+  --color-light: #ffffff;       /* pure crisp white */
+  --color-sand: #f3efe6;        /* soft champagne ivory */
+  --color-terracotta: #9a7012;  /* rich royal gold primary */
+  --color-ochre: #7d590a;       /* deep antique gold hover */
+  --color-gold: #d4a017;        /* bright burnished gold */
+  --color-stone: #1f1d1a;       /* deep luxury charcoal */
+  --color-oasis: #b4861e;       /* champagne gold accent */
   --color-whatsapp: #25D366;    /* WhatsApp green */
   
   --font-sans: 'Open Sans', sans-serif;
@@ -75,17 +75,17 @@ section li.text-sm {
 
 /* Navbar Utilities */
 .nav-transparent {
-  background: linear-gradient(180deg, rgba(15,23,42,0.75) 0%, rgba(15,23,42,0) 100%);
+  background: linear-gradient(180deg, rgba(31,29,26,0.75) 0%, rgba(31,29,26,0) 100%);
   padding: 1.25rem 0;
 }
 
 .nav-glass {
-  background: rgba(248, 250, 252, 0.94);
+  background: rgba(255, 255, 255, 0.95);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border-bottom: 1px solid rgba(15, 118, 110, 0.14);
+  border-bottom: 1px solid rgba(212, 160, 23, 0.25);
   padding: 0.75rem 0;
-  box-shadow: 0 4px 25px -4px rgba(15, 23, 42, 0.08);
+  box-shadow: 0 4px 25px -4px rgba(31, 29, 26, 0.08);
 }
 
 /* Swiper Hero Slider */
@@ -212,11 +212,11 @@ section li.text-sm {
 
 /* Package Card Badge */
 .badge-desert {
-  background: linear-gradient(135deg, #0f766e 0%, #115e59 100%);
+  background: linear-gradient(135deg, #9a7012 0%, #7d590a 100%);
 }
 
 .badge-gold {
-  background: linear-gradient(135deg, #d4a017 0%, #b45309 100%);
+  background: linear-gradient(135deg, #d4a017 0%, #9a7012 100%);
 }
 
 /* Card Hover Elevation */
@@ -225,7 +225,7 @@ section li.text-sm {
 }
 .hover-card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 20px 30px -10px rgba(15, 118, 110, 0.14);
+  box-shadow: 0 20px 30px -10px rgba(212, 160, 23, 0.18);
 }
 
 /* Utility to hide scrollbar */

@@ -47,13 +47,13 @@
         extend: {
           colors: {
             desert: {
-              light: '#f8fafc',
-              sand: '#e2e8f0',
-              terracotta: '#0f766e',
-              ochre: '#115e59',
+              light: '#ffffff',
+              sand: '#f3efe6',
+              terracotta: '#9a7012',
+              ochre: '#7d590a',
               gold: '#d4a017',
-              stone: '#0f172a',
-              oasis: '#0284c7',
+              stone: '#1f1d1a',
+              oasis: '#b4861e',
               whatsapp: '#25D366'
             }
           },
@@ -519,7 +519,7 @@
   <!-- ==========================================
        ACTIVITIES SECTION (Horizontal Split Luxury Cards)
        ========================================== -->
-  <section id="activities" class="py-24 bg-desert-light border-y border-desert-sand">
+  <section id="activities" class="py-24 bg-desert-sand/40 border-y border-desert-gold/20">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
       
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-desert-sand pb-8">
@@ -543,7 +543,7 @@
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
         
         <!-- Activity 1: Camel Trek -->
-        <div class="bg-desert-stone text-white rounded-3xl overflow-hidden shadow-xl flex flex-col sm:flex-row group border border-desert-stone/10">
+        <div class="bg-white text-desert-stone rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow flex flex-col sm:flex-row group border border-desert-gold/30">
           <div class="sm:w-2/5 h-56 sm:h-auto relative overflow-hidden shrink-0">
             <img src="images/trek-caravan-dunes.jpg" alt="Balade en dromadaire" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
             <span class="absolute top-3 left-3 w-8 h-8 rounded-full bg-desert-stone/80 backdrop-blur text-desert-gold font-heading font-black text-xs flex items-center justify-center border border-desert-gold/40">01</span>
@@ -551,16 +551,16 @@
           <div class="sm:w-3/5 p-6 flex flex-col justify-between space-y-4">
             <div class="space-y-2.5">
               <div class="flex items-center justify-between gap-2 flex-wrap">
-                <span class="text-[10px] font-bold uppercase tracking-widest text-desert-gold">Le Plus Authentique</span>
-                <span class="bg-desert-terracotta/25 text-emerald-300 border border-emerald-500/30 text-[11px] font-bold px-2.5 py-0.5 rounded-full">Sur Demande</span>
+                <span class="text-[10px] font-bold uppercase tracking-widest text-desert-terracotta">Le Plus Authentique</span>
+                <span class="bg-desert-gold/15 text-desert-terracotta border border-desert-gold/40 text-[11px] font-bold px-3 py-0.5 rounded-full">Sur Demande</span>
               </div>
-              <h3 class="font-heading font-bold text-lg sm:text-xl text-white group-hover:text-desert-gold transition-colors">Balade à dos de dromadaire (Coucher & Lever de soleil)</h3>
-              <p class="text-xs text-slate-300 leading-relaxed">
+              <h3 class="font-heading font-bold text-lg sm:text-xl text-desert-stone group-hover:text-desert-terracotta transition-colors">Balade à dos de dromadaire (Coucher & Lever de soleil)</h3>
+              <p class="text-xs text-desert-stone/80 leading-relaxed">
                 Avancez au pas calme des dromadaires à travers les vagues de sable alors que le couchant pare le ciel de teintes pourpres et dorées.
               </p>
             </div>
-            <div class="flex items-center gap-2.5 pt-3 border-t border-white/10">
-              <button class="activity-quick-view-btn flex-1 py-2.5 bg-white/10 hover:bg-white/20 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition-colors" data-act-id="camel">
+            <div class="flex items-center gap-2.5 pt-3 border-t border-desert-sand">
+              <button class="activity-quick-view-btn flex-1 py-2.5 bg-desert-sand/60 hover:bg-desert-sand text-desert-stone font-bold text-xs uppercase tracking-wider rounded-xl transition-colors" data-act-id="camel">
                 Aperçu Rapide
               </button>
               <a href="https://wa.me/212615396800?text=Bonjour%20!%20Je%20souhaite%20r%C3%A9server%20une%20balade%20en%20dromadaire%20%C3%A0%20Erg%20Chegaga." target="_blank" class="px-4 py-2.5 bg-desert-terracotta hover:bg-desert-ochre text-white rounded-xl transition-colors flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider" title="Réserver sur WhatsApp">
@@ -571,7 +571,7 @@
         </div>
 
         <!-- Activity 2: 4x4 Safari -->
-        <div class="bg-desert-stone text-white rounded-3xl overflow-hidden shadow-xl flex flex-col sm:flex-row group border border-desert-stone/10">
+        <div class="bg-white text-desert-stone rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow flex flex-col sm:flex-row group border border-desert-gold/30">
           <div class="sm:w-2/5 h-56 sm:h-auto relative overflow-hidden shrink-0">
             <img src="images/tour-lake-iriqui.jpg" alt="Safari 4x4" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
             <span class="absolute top-3 left-3 w-8 h-8 rounded-full bg-desert-stone/80 backdrop-blur text-desert-gold font-heading font-black text-xs flex items-center justify-center border border-desert-gold/40">02</span>
@@ -579,16 +579,16 @@
           <div class="sm:w-3/5 p-6 flex flex-col justify-between space-y-4">
             <div class="space-y-2.5">
               <div class="flex items-center justify-between gap-2 flex-wrap">
-                <span class="text-[10px] font-bold uppercase tracking-widest text-desert-gold">Adrénaline & Grands Espaces</span>
-                <span class="bg-desert-terracotta/25 text-emerald-300 border border-emerald-500/30 text-[11px] font-bold px-2.5 py-0.5 rounded-full">Sur Demande</span>
+                <span class="text-[10px] font-bold uppercase tracking-widest text-desert-terracotta">Adrénaline & Grands Espaces</span>
+                <span class="bg-desert-gold/15 text-desert-terracotta border border-desert-gold/40 text-[11px] font-bold px-3 py-0.5 rounded-full">Sur Demande</span>
               </div>
-              <h3 class="font-heading font-bold text-lg sm:text-xl text-white group-hover:text-desert-gold transition-colors">Safari 4x4 Hors-Piste & Dunes Géantes</h3>
-              <p class="text-xs text-slate-300 leading-relaxed">
+              <h3 class="font-heading font-bold text-lg sm:text-xl text-desert-stone group-hover:text-desert-terracotta transition-colors">Safari 4x4 Hors-Piste & Dunes Géantes</h3>
+              <p class="text-xs text-desert-stone/80 leading-relaxed">
                 Pistes mythiques de l'ancien rallye Paris-Dakar, traversée du lac asséché d'Iriki et franchissement spectaculaire de dunes en véhicule tout-terrain.
               </p>
             </div>
-            <div class="flex items-center gap-2.5 pt-3 border-t border-white/10">
-              <button class="activity-quick-view-btn flex-1 py-2.5 bg-white/10 hover:bg-white/20 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition-colors" data-act-id="safari4x4">
+            <div class="flex items-center gap-2.5 pt-3 border-t border-desert-sand">
+              <button class="activity-quick-view-btn flex-1 py-2.5 bg-desert-sand/60 hover:bg-desert-sand text-desert-stone font-bold text-xs uppercase tracking-wider rounded-xl transition-colors" data-act-id="safari4x4">
                 Aperçu Rapide
               </button>
               <a href="https://wa.me/212615396800?text=Bonjour%20!%20Je%20souhaite%20r%C3%A9server%20un%20Safari%204x4%20%C3%A0%20Erg%20Chegaga." target="_blank" class="px-4 py-2.5 bg-desert-terracotta hover:bg-desert-ochre text-white rounded-xl transition-colors flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider" title="Réserver sur WhatsApp">
@@ -599,7 +599,7 @@
         </div>
 
         <!-- Activity 3: Quad Biking -->
-        <div class="bg-desert-stone text-white rounded-3xl overflow-hidden shadow-xl flex flex-col sm:flex-row group border border-desert-stone/10">
+        <div class="bg-white text-desert-stone rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow flex flex-col sm:flex-row group border border-desert-gold/30">
           <div class="sm:w-2/5 h-56 sm:h-auto relative overflow-hidden shrink-0">
             <img src="images/activity-quad-rider.jpg" alt="Quad dans les dunes" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
             <span class="absolute top-3 left-3 w-8 h-8 rounded-full bg-desert-stone/80 backdrop-blur text-desert-gold font-heading font-black text-xs flex items-center justify-center border border-desert-gold/40">03</span>
@@ -607,16 +607,16 @@
           <div class="sm:w-3/5 p-6 flex flex-col justify-between space-y-4">
             <div class="space-y-2.5">
               <div class="flex items-center justify-between gap-2 flex-wrap">
-                <span class="text-[10px] font-bold uppercase tracking-widest text-desert-gold">Aventure & Sensations</span>
-                <span class="bg-desert-terracotta/25 text-emerald-300 border border-emerald-500/30 text-[11px] font-bold px-2.5 py-0.5 rounded-full">Sur Demande</span>
+                <span class="text-[10px] font-bold uppercase tracking-widest text-desert-terracotta">Aventure & Sensations</span>
+                <span class="bg-desert-gold/15 text-desert-terracotta border border-desert-gold/40 text-[11px] font-bold px-3 py-0.5 rounded-full">Sur Demande</span>
               </div>
-              <h3 class="font-heading font-bold text-lg sm:text-xl text-white group-hover:text-desert-gold transition-colors">Expédition Quad & Buggy dans les Dunes</h3>
-              <p class="text-xs text-slate-300 leading-relaxed">
+              <h3 class="font-heading font-bold text-lg sm:text-xl text-desert-stone group-hover:text-desert-terracotta transition-colors">Expédition Quad & Buggy dans les Dunes</h3>
+              <p class="text-xs text-desert-stone/80 leading-relaxed">
                 Ressentez la puissance de quads tout-terrain sur les crêtes sablonneuses d'Erg Chegaga sous l'encadrement de nos guides professionnels.
               </p>
             </div>
-            <div class="flex items-center gap-2.5 pt-3 border-t border-white/10">
-              <button class="activity-quick-view-btn flex-1 py-2.5 bg-white/10 hover:bg-white/20 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition-colors" data-act-id="quad">
+            <div class="flex items-center gap-2.5 pt-3 border-t border-desert-sand">
+              <button class="activity-quick-view-btn flex-1 py-2.5 bg-desert-sand/60 hover:bg-desert-sand text-desert-stone font-bold text-xs uppercase tracking-wider rounded-xl transition-colors" data-act-id="quad">
                 Aperçu Rapide
               </button>
               <a href="https://wa.me/212615396800?text=Bonjour%20!%20Je%20souhaite%20r%C3%A9server%20une%20session%20Quad%20%C3%A0%20Erg%20Chegaga." target="_blank" class="px-4 py-2.5 bg-desert-terracotta hover:bg-desert-ochre text-white rounded-xl transition-colors flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider" title="Réserver sur WhatsApp">
@@ -627,7 +627,7 @@
         </div>
 
         <!-- Activity 4: Sandboarding -->
-        <div class="bg-desert-stone text-white rounded-3xl overflow-hidden shadow-xl flex flex-col sm:flex-row group border border-desert-stone/10">
+        <div class="bg-white text-desert-stone rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow flex flex-col sm:flex-row group border border-desert-gold/30">
           <div class="sm:w-2/5 h-56 sm:h-auto relative overflow-hidden shrink-0">
             <img src="images/sandboarding-dunes.jpg" alt="Sandboarding" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
             <span class="absolute top-3 left-3 w-8 h-8 rounded-full bg-desert-stone/80 backdrop-blur text-desert-gold font-heading font-black text-xs flex items-center justify-center border border-desert-gold/40">04</span>
@@ -635,16 +635,16 @@
           <div class="sm:w-3/5 p-6 flex flex-col justify-between space-y-4">
             <div class="space-y-2.5">
               <div class="flex items-center justify-between gap-2 flex-wrap">
-                <span class="text-[10px] font-bold uppercase tracking-widest text-desert-gold">Plaisir & Glisse Pure</span>
-                <span class="bg-desert-gold/20 text-desert-gold border border-desert-gold/30 text-[11px] font-bold px-2.5 py-0.5 rounded-full">Inclus avec le Camp</span>
+                <span class="text-[10px] font-bold uppercase tracking-widest text-desert-terracotta">Plaisir & Glisse Pure</span>
+                <span class="bg-desert-gold/20 text-desert-ochre border border-desert-gold/40 text-[11px] font-bold px-3 py-0.5 rounded-full">Inclus avec le Camp</span>
               </div>
-              <h3 class="font-heading font-bold text-lg sm:text-xl text-white group-hover:text-desert-gold transition-colors">Sandboarding sur Dunes Géantes (300m)</h3>
-              <p class="text-xs text-slate-300 leading-relaxed">
+              <h3 class="font-heading font-bold text-lg sm:text-xl text-desert-stone group-hover:text-desert-terracotta transition-colors">Sandboarding sur Dunes Géantes (300m)</h3>
+              <p class="text-xs text-desert-stone/80 leading-relaxed">
                 Glissez sur les plus grandes pentes du Sahara marocain grâce à nos planches fartées. Gratuit pour tous les résidents du bivouac !
               </p>
             </div>
-            <div class="flex items-center gap-2.5 pt-3 border-t border-white/10">
-              <button class="activity-quick-view-btn flex-1 py-2.5 bg-white/10 hover:bg-white/20 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition-colors" data-act-id="sandboarding">
+            <div class="flex items-center gap-2.5 pt-3 border-t border-desert-sand">
+              <button class="activity-quick-view-btn flex-1 py-2.5 bg-desert-sand/60 hover:bg-desert-sand text-desert-stone font-bold text-xs uppercase tracking-wider rounded-xl transition-colors" data-act-id="sandboarding">
                 Aperçu Rapide
               </button>
               <a href="https://wa.me/212615396800?text=Bonjour%20!%20Parlez-moi%20du%20sandboarding%20%C3%A0%20Erg%20Chegaga." target="_blank" class="px-4 py-2.5 bg-desert-terracotta hover:bg-desert-ochre text-white rounded-xl transition-colors flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider" title="Réserver sur WhatsApp">
@@ -655,7 +655,7 @@
         </div>
 
         <!-- Activity 5: Stargazing -->
-        <div class="bg-desert-stone text-white rounded-3xl overflow-hidden shadow-xl flex flex-col sm:flex-row group border border-desert-stone/10">
+        <div class="bg-white text-desert-stone rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow flex flex-col sm:flex-row group border border-desert-gold/30">
           <div class="sm:w-2/5 h-56 sm:h-auto relative overflow-hidden shrink-0">
             <img src="images/stargazing-night.jpg" alt="Astronomie" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
             <span class="absolute top-3 left-3 w-8 h-8 rounded-full bg-desert-stone/80 backdrop-blur text-desert-gold font-heading font-black text-xs flex items-center justify-center border border-desert-gold/40">05</span>
@@ -663,16 +663,16 @@
           <div class="sm:w-3/5 p-6 flex flex-col justify-between space-y-4">
             <div class="space-y-2.5">
               <div class="flex items-center justify-between gap-2 flex-wrap">
-                <span class="text-[10px] font-bold uppercase tracking-widest text-desert-gold">Ciel Pur Bortle 1</span>
-                <span class="bg-desert-gold/20 text-desert-gold border border-desert-gold/30 text-[11px] font-bold px-2.5 py-0.5 rounded-full">Inclus</span>
+                <span class="text-[10px] font-bold uppercase tracking-widest text-desert-terracotta">Ciel Pur Bortle 1</span>
+                <span class="bg-desert-gold/20 text-desert-ochre border border-desert-gold/40 text-[11px] font-bold px-3 py-0.5 rounded-full">Inclus</span>
               </div>
-              <h3 class="font-heading font-bold text-lg sm:text-xl text-white group-hover:text-desert-gold transition-colors">Astronomie & Voie Lactée sous les Étoiles</h3>
-              <p class="text-xs text-slate-300 leading-relaxed">
+              <h3 class="font-heading font-bold text-lg sm:text-xl text-desert-stone group-hover:text-desert-terracotta transition-colors">Astronomie & Voie Lactée sous les Étoiles</h3>
+              <p class="text-xs text-desert-stone/80 leading-relaxed">
                 Admirez une voûte céleste d'une pureté absolue, sans aucune lumière citadine. Constellations, étoiles filantes et cœur de la Voie Lactée à l'œil nu.
               </p>
             </div>
-            <div class="flex items-center gap-2.5 pt-3 border-t border-white/10">
-              <button class="activity-quick-view-btn flex-1 py-2.5 bg-white/10 hover:bg-white/20 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition-colors" data-act-id="stargazing">
+            <div class="flex items-center gap-2.5 pt-3 border-t border-desert-sand">
+              <button class="activity-quick-view-btn flex-1 py-2.5 bg-desert-sand/60 hover:bg-desert-sand text-desert-stone font-bold text-xs uppercase tracking-wider rounded-xl transition-colors" data-act-id="stargazing">
                 Aperçu Rapide
               </button>
               <a href="https://wa.me/212615396800?text=Bonjour%20!%20Je%20souhaite%20des%20informations%20sur%20l'observation%20des%20%C3%A9toiles." target="_blank" class="px-4 py-2.5 bg-desert-terracotta hover:bg-desert-ochre text-white rounded-xl transition-colors flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider" title="Réserver sur WhatsApp">
@@ -683,7 +683,7 @@
         </div>
 
         <!-- Activity 6: Berber Music Campfire -->
-        <div class="bg-desert-stone text-white rounded-3xl overflow-hidden shadow-xl flex flex-col sm:flex-row group border border-desert-stone/10">
+        <div class="bg-white text-desert-stone rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow flex flex-col sm:flex-row group border border-desert-gold/30">
           <div class="sm:w-2/5 h-56 sm:h-auto relative overflow-hidden shrink-0">
             <img src="images/trek-campfire-night.jpg" alt="Musique au feu de camp" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
             <span class="absolute top-3 left-3 w-8 h-8 rounded-full bg-desert-stone/80 backdrop-blur text-desert-gold font-heading font-black text-xs flex items-center justify-center border border-desert-gold/40">06</span>
@@ -691,16 +691,16 @@
           <div class="sm:w-3/5 p-6 flex flex-col justify-between space-y-4">
             <div class="space-y-2.5">
               <div class="flex items-center justify-between gap-2 flex-wrap">
-                <span class="text-[10px] font-bold uppercase tracking-widest text-desert-gold">Âme Culturelle</span>
-                <span class="bg-desert-gold/20 text-desert-gold border border-desert-gold/30 text-[11px] font-bold px-2.5 py-0.5 rounded-full">Inclus</span>
+                <span class="text-[10px] font-bold uppercase tracking-widest text-desert-terracotta">Âme Culturelle</span>
+                <span class="bg-desert-gold/20 text-desert-ochre border border-desert-gold/40 text-[11px] font-bold px-3 py-0.5 rounded-full">Inclus</span>
               </div>
-              <h3 class="font-heading font-bold text-lg sm:text-xl text-white group-hover:text-desert-gold transition-colors">Soirée Feu de Camp & Musique Nomade Live</h3>
-              <p class="text-xs text-slate-300 leading-relaxed">
+              <h3 class="font-heading font-bold text-lg sm:text-xl text-desert-stone group-hover:text-desert-terracotta transition-colors">Soirée Feu de Camp & Musique Nomade Live</h3>
+              <p class="text-xs text-desert-stone/80 leading-relaxed">
                 Partagez des rythmes Gnawa entraînants, des cercles de percussions nomades, le rituel du thé à la menthe et les contes du Sahara sous les étoiles.
               </p>
             </div>
-            <div class="flex items-center gap-2.5 pt-3 border-t border-white/10">
-              <button class="activity-quick-view-btn flex-1 py-2.5 bg-white/10 hover:bg-white/20 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition-colors" data-act-id="nomadmusic">
+            <div class="flex items-center gap-2.5 pt-3 border-t border-desert-sand">
+              <button class="activity-quick-view-btn flex-1 py-2.5 bg-desert-sand/60 hover:bg-desert-sand text-desert-stone font-bold text-xs uppercase tracking-wider rounded-xl transition-colors" data-act-id="nomadmusic">
                 Aperçu Rapide
               </button>
               <a href="https://wa.me/212615396800?text=Bonjour%20!%20Parlez-moi%20de%20la%20soir%C3%A9e%20musique%20au%20feu%20de%20camp." target="_blank" class="px-4 py-2.5 bg-desert-terracotta hover:bg-desert-ochre text-white rounded-xl transition-colors flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider" title="Réserver sur WhatsApp">
