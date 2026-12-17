@@ -27,6 +27,7 @@ html {
 
 body {
   font-family: var(--font-sans);
+  font-weight: 600;
   background-color: var(--color-light);
   color: var(--color-stone);
   overflow-x: hidden;
