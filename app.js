@@ -247,7 +247,7 @@ function initActivitiesModals() {
 
         if (modalWaBtn) {
           const waMsg = encodeURIComponent(`Bonjour ! Je souhaite obtenir un devis et réserver l'activité : ${data.title} à Erg Chegaga.`);
-          modalWaBtn.href = `https://wa.me/212615396800?text=${waMsg}`;
+          modalWaBtn.href = `https://wa.me/212699374176?text=${waMsg}`;
         }
 
         modal.classList.remove("hidden");
@@ -413,7 +413,7 @@ const blogArticles = [
           <a href="camp.html" class="px-5 py-2.5 bg-desert-stone hover:bg-desert-terracotta text-white text-xs font-bold uppercase tracking-wider rounded-xl transition-colors">
             Découvrir le Bivouac
           </a>
-          <a href="https://wa.me/212615396800?text=Bonjour%20!%20J'ai%20lu%20votre%20article%20'Traversée du Lac Iriki en 4x4 : Sur les Traces du Mythique Paris‑Dakar'%20et%20je%20souhaite%20obtenir%20un%20devis." target="_blank" class="px-5 py-2.5 bg-desert-whatsapp hover:bg-green-600 text-white text-xs font-bold uppercase tracking-wider rounded-xl transition-colors flex items-center gap-1.5">
+          <a href="https://wa.me/212699374176?text=Bonjour%20!%20J'ai%20lu%20votre%20article%20'Traversée du Lac Iriki en 4x4 : Sur les Traces du Mythique Paris‑Dakar'%20et%20je%20souhaite%20obtenir%20un%20devis." target="_blank" class="px-5 py-2.5 bg-desert-whatsapp hover:bg-green-600 text-white text-xs font-bold uppercase tracking-wider rounded-xl transition-colors flex items-center gap-1.5">
             <i class="fab fa-whatsapp"></i> Réserver sur WhatsApp
           </a>
         </div>
@@ -467,7 +467,7 @@ const blogArticles = [
           <a href="camp.html" class="px-5 py-2.5 bg-desert-stone hover:bg-desert-terracotta text-white text-xs font-bold uppercase tracking-wider rounded-xl transition-colors">
             Découvrir le Bivouac
           </a>
-          <a href="https://wa.me/212615396800?text=Bonjour%20!%20J'ai%20lu%20votre%20article%20'Bivouac de Luxe à Erg Chegaga : Confort Moderne au Cœur des Dunes Sauvages'%20et%20je%20souhaite%20obtenir%20un%20devis." target="_blank" class="px-5 py-2.5 bg-desert-whatsapp hover:bg-green-600 text-white text-xs font-bold uppercase tracking-wider rounded-xl transition-colors flex items-center gap-1.5">
+          <a href="https://wa.me/212699374176?text=Bonjour%20!%20J'ai%20lu%20votre%20article%20'Bivouac de Luxe à Erg Chegaga : Confort Moderne au Cœur des Dunes Sauvages'%20et%20je%20souhaite%20obtenir%20un%20devis." target="_blank" class="px-5 py-2.5 bg-desert-whatsapp hover:bg-green-600 text-white text-xs font-bold uppercase tracking-wider rounded-xl transition-colors flex items-center gap-1.5">
             <i class="fab fa-whatsapp"></i> Réserver sur WhatsApp
           </a>
         </div>
@@ -528,7 +528,7 @@ const blogArticles = [
           <a href="camp.html" class="px-5 py-2.5 bg-desert-stone hover:bg-desert-terracotta text-white text-xs font-bold uppercase tracking-wider rounded-xl transition-colors">
             Découvrir le Bivouac de Luxe
           </a>
-          <a href="https://wa.me/212615396800?text=Bonjour%20!%20J'ai%20lu%20votre%20Guide%20Complet%20Erg%20Chegaga%20et%20je%20souhaite%20r%C3%A9server." target="_blank" class="px-5 py-2.5 bg-desert-whatsapp hover:bg-green-600 text-white text-xs font-bold uppercase tracking-wider rounded-xl transition-colors flex items-center gap-1.5">
+          <a href="https://wa.me/212699374176?text=Bonjour%20!%20J'ai%20lu%20votre%20Guide%20Complet%20Erg%20Chegaga%20et%20je%20souhaite%20r%C3%A9server." target="_blank" class="px-5 py-2.5 bg-desert-whatsapp hover:bg-green-600 text-white text-xs font-bold uppercase tracking-wider rounded-xl transition-colors flex items-center gap-1.5">
             <i class="fab fa-whatsapp"></i> Réserver sur WhatsApp
           </a>
         </div>
@@ -765,7 +765,7 @@ function initBookingForm() {
       (notes ? `📝 *Demandes particulières :* ${notes}\n\n` : `\n`) +
       `Merci de m'indiquer les disponibilités et le tarif. À bientôt !`;
 
-    const waUrl = `https://wa.me/212615396800?text=${encodeURIComponent(msg)}`;
+    const waUrl = `https://wa.me/212699374176?text=${encodeURIComponent(msg)}`;
     window.open(waUrl, "_blank");
 
     const feedback = document.getElementById("booking-feedback");
