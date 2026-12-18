@@ -2,8 +2,8 @@ name: Automated Erg Chegaga SEO Auto-Blog
 
 on:
   schedule:
-    # Runs EVERY DAY at 09:00 UTC (10:00 Moroccan time)
-    - cron: '0 9 * * *'
+    # Runs across varied daily hours; script enforces max 1 post per day
+    - cron: '17 8,11,14,17,20 * * *'
   workflow_dispatch:
 
 permissions:
@@ -33,6 +33,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_EVENT_NAME: ${{ github.event_name }}
         run: |
           python scripts/autoblog.py
 
@@ -40,5 +41,5 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add app.js blog.html topics.txt used_topics.txt used_images.json sitemap.xml
+          git add app.js blog.html topics.txt used_topics.txt used_images.json sitemap.xml llms-full.txt
           git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-Blog: Publish new SEO article [skip ci]" && git push origin main)

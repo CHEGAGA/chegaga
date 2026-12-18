@@ -14,8 +14,19 @@ USED_IMAGES_FILE = os.path.join(BASE_DIR, "used_images.json")
 APP_JS_FILE = os.path.join(BASE_DIR, "app.js")
 BLOG_HTML_FILE = os.path.join(BASE_DIR, "blog.html")
 SITEMAP_FILE = os.path.join(BASE_DIR, "sitemap.xml")
+LLMS_FULL_FILE = os.path.join(BASE_DIR, "llms-full.txt")
 
 GH_TOKEN = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN", "")
+EVENT_NAME = os.environ.get("GITHUB_EVENT_NAME", "manual")
+
+# Enforce strictly 1 post per day on scheduled runs
+today_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+if EVENT_NAME == "schedule" and os.path.exists(USED_TOPICS_FILE):
+    with open(USED_TOPICS_FILE, "r", encoding="utf-8") as f:
+        used_lines = f.read()
+    if f"{today_str} |" in used_lines:
+        print(f"Daily post already published for {today_str}. Skipping scheduled run.")
+        exit(0)
 
 # 2. Rich Categorized Image Library (Diverse, High-Quality Chegaga Images)
 IMAGE_CATEGORIES = {
@@ -170,14 +181,16 @@ system_prompt = (
     "Tu es le guide nomade expert et rédacteur SEO principal pour 'Erg Chegaga Desert Tours' (https://ergchegaga.com), "
     "la référence locale du tourisme authentique dans le grand erg du Sud marocain (M'hamid El Ghizlane, Zagora, Foum Zguid, Lac Iriki).\n\n"
     "Consignes de rédaction indispensables :\n"
-    "1. Rédige un article de blog complet, captivant et très approfondi de 1 000 à 1 300 mots STRICTEMENT EN FRANÇAIS.\n"
+    "1. Rédige un article de blog complet, captivant et très approfondi de 950 à 1 200 mots STRICTEMENT EN FRANÇAIS.\n"
     "2. Le ton doit être immersif, chaleureux, expert et authentique (l'âme nomade, le silence majestueux, le thé au coin du feu, les 300 m de dunes).\n"
     "3. Mets en valeur Erg Chegaga par rapport aux zones commerciales comme Merzouga : Chegaga est resté 100% sauvage, sans pylônes ni béton, accessible uniquement en 4x4.\n"
     "4. NE MENTIONNE AUCUN PRIX FIXE en euros ou dirhams. Précise que les tarifs sont personnalisés et 'Sur Demande' en contactant l'équipe directement sur WhatsApp.\n"
-    "5. Structure de l'article :\n"
-    "   - Une accroche captivante de 2 phrases contenant le mot-clé principal dans les 100 premiers mots.\n"
+    "5. Structure SEO + AEO + GEO obligatoire :\n"
+    "   - Commence par un encadré 'Réponse Rapide' (40 à 55 mots) dans un <div class=\"p-4 mb-6 bg-desert-sand/40 border-l-4 border-desert-terracotta rounded-r-xl\"><strong>En Bref :</strong> ...</div>.\n"
     "   - 4 à 5 sous-titres bien formulés avec <h4>1. ...</h4>, <h4>2. ...</h4>, etc.\n"
+    "   - Inclus naturellement des liens internes HTML vers <a href=\"tours.html\" class=\"text-desert-terracotta underline font-semibold\">nos circuits 4x4</a>, <a href=\"camp.html\" class=\"text-desert-terracotta underline font-semibold\">notre bivouac de luxe</a>, et <a href=\"activities.html\" class=\"text-desert-terracotta underline font-semibold\">nos activités sahariennes</a>.\n"
     "   - Des paragraphes riches avec <p class=\"mb-4\">, des listes à puces <ul class=\"list-disc pl-5 mb-4 space-y-2 text-desert-stone/85\"> et <strong> pour les termes clés.\n"
+    "   - Termine par une section <h4>Questions Fréquentes (FAQ)</h4> contenant 3 questions/réponses précises.\n"
     "6. Retourne UNIQUEMENT un objet JSON valide sans balises markdown markdown/json, avec cette structure exacte :\n"
     "{\n"
     "  \"title\": \"Titre percutant et accrocheur\",\n"
@@ -381,12 +394,25 @@ if os.path.exists(SITEMAP_FILE):
     except Exception as e:
         print(f"Sitemap update warning: {e}")
 
-# 9. Update Topics Queue
+# 9. Update llms-full.txt & Topics Queue
+if os.path.exists(LLMS_FULL_FILE):
+    try:
+        with open(LLMS_FULL_FILE, "r", encoding="utf-8") as f:
+            llms_txt = f.read()
+        if "## Articles Récents du Blog" not in llms_txt:
+            llms_txt += "\n\n---\n\n## Articles Récents du Blog\n"
+        llms_txt += f"- **{article_title}** ({today_str}) : {article_snippet} ([Lire sur le blog](https://ergchegaga.com/blog.html))\n"
+        with open(LLMS_FULL_FILE, "w", encoding="utf-8") as f:
+            f.write(llms_txt)
+        print("Updated llms-full.txt with new article!")
+    except Exception as e:
+        print(f"llms-full.txt update warning: {e}")
+
 with open(TOPICS_FILE, "w", encoding="utf-8") as f:
     f.write("\n".join(raw_topics[1:]) + "\n")
 
 with open(USED_TOPICS_FILE, "a", encoding="utf-8") as f:
-    f.write(selected_topic + "\n")
+    f.write(f"{today_str} | {selected_topic}\n")
 
 print(f"\n==========================================")
 print(f"Article Published Successfully!")
