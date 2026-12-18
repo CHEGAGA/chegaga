@@ -230,74 +230,43 @@ def parse_ai_json(raw_text):
 
 article_data = None
 
-# Attempt 1: GitHub Models Inference API (uses standard GITHUB_TOKEN inside GitHub Actions)
-if GH_TOKEN:
-    gh_endpoints = [
-        ("https://models.github.ai/inference/chat/completions", ["openai/gpt-4o-mini", "openai/gpt-4o"]),
-        ("https://models.inference.ai.azure.com/chat/completions", ["gpt-4o-mini", "gpt-4o"])
-    ]
-    for url, models in gh_endpoints:
-        if article_data:
-            break
-        for model in models:
-            try:
-                print(f"Attempting GitHub Models ({model}) at {url}...")
-                resp = requests.post(
-                    url,
-                    headers={
-                        "Authorization": f"Bearer {GH_TOKEN}",
-                        "Content-Type": "application/json"
-                    },
-                    json={
-                        "model": model,
-                        "messages": [
-                            {"role": "system", "content": system_prompt},
-                            {"role": "user", "content": user_prompt}
-                        ],
-                        "temperature": 0.7,
-                        "response_format": {"type": "json_object"}
-                    },
-                    timeout=90
-                )
-                if resp.status_code == 200:
-                    raw_json = resp.json()["choices"][0]["message"]["content"]
-                    article_data = parse_ai_json(raw_json)
-                    if article_data:
-                        print(f"GitHub Models ({model}) generation successful!")
-                        break
-                else:
-                    print(f"GitHub Models ({model}) status: {resp.status_code} - {resp.text[:120]}")
-            except Exception as e:
-                print(f"GitHub Models ({model}) error: {e}")
-
-# Attempt 2: Pollinations AI (100% Free, No token required)
-if not article_data:
-    for attempt in range(1, 3):
-        print(f"Attempting Pollinations AI generation (try {attempt}/2)...")
-        try:
-            poll_res = requests.post(
-                "https://text.pollinations.ai/openai",
-                headers={"Content-Type": "application/json"},
-                json={
-                    "model": "openai",
-                    "messages": [
-                        {"role": "system", "content": system_prompt},
-                        {"role": "user", "content": user_prompt}
-                    ],
-                    "temperature": 0.7,
-                    "jsonMode": True
-                },
-                timeout=90
-            )
-            if poll_res.status_code == 200:
-                content_str = poll_res.json()["choices"][0]["message"]["content"]
-                article_data = parse_ai_json(content_str)
-                if article_data:
-                    print("Pollinations AI generation successful!")
-                    break
-        except Exception as e:
-            print(f"Pollinations AI error: {e}")
-        time.sleep(2)
+# Attempt 1: Pollinations Gen API (100% Free, No API Key Required)
+gen_models = [
+    "openai/gpt-5.4-nano",
+    "mistralai/mistral-large-4",
+    "deepseek/deepseek-v4.1-flash-1017"
+]
+for model in gen_models:
+    if article_data:
+        break
+    print(f"Attempting Pollinations Gen API ({model})...")
+    try:
+        poll_res = requests.post(
+            "https://gen.pollinations.ai/v1/chat/completions",
+            headers={"Content-Type": "application/json"},
+            json={
+                "model": model,
+                "messages": [
+                    {"role": "system", "content": system_prompt},
+                    {"role": "user", "content": user_prompt}
+                ],
+                "temperature": 0.7
+            },
+            timeout=120
+        )
+        if poll_res.status_code == 200:
+            content_str = poll_res.json()["choices"][0]["message"]["content"]
+            article_data = parse_ai_json(content_str)
+            if article_data:
+                print(f"Pollinations Gen API ({model}) generation successful!")
+                break
+            else:
+                print(f"Pollinations Gen API ({model}) JSON parse returned None")
+        else:
+            print(f"Pollinations Gen API ({model}) status: {poll_res.status_code} - {poll_res.text[:150]}")
+    except Exception as e:
+        print(f"Pollinations Gen API ({model}) error: {e}")
+    time.sleep(2)
 
 if not article_data or not article_data.get("content"):
     print("Error: Failed to generate article from all free AI providers.")
