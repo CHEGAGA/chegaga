@@ -203,68 +203,101 @@ system_prompt = (
 user_prompt = f"Rédige l'article complet et détaillé sur le sujet : '{selected_topic}'."
 
 # 5. Multi-Provider AI Inference Pipeline (100% Free)
+def parse_ai_json(raw_text):
+    cleaned = re.sub(r"^```json\s*", "", raw_text.strip())
+    cleaned = re.sub(r"^```\s*", "", cleaned)
+    cleaned = re.sub(r"\s*```$", "", cleaned).strip()
+    for strict_mode in (True, False):
+        try:
+            data = json.loads(cleaned, strict=strict_mode)
+            if isinstance(data, dict) and data.get("content"):
+                return data
+        except Exception:
+            pass
+    # Regex fallback if LLM left unescaped quotes or newlines inside content
+    m_title = re.search(r'"title"\s*:\s*"([^"\n]+)"', cleaned)
+    m_tag = re.search(r'"tag"\s*:\s*"([^"\n]+)"', cleaned)
+    m_snippet = re.search(r'"snippet"\s*:\s*"([^"\n]+)"', cleaned)
+    m_content = re.search(r'"content"\s*:\s*"(.*)"\s*\}?\s*$', cleaned, re.S)
+    if m_content:
+        return {
+            "title": m_title.group(1) if m_title else selected_topic,
+            "tag": m_tag.group(1) if m_tag else "Guide du Désert",
+            "snippet": m_snippet.group(1) if m_snippet else "",
+            "content": m_content.group(1).replace('\\"', '"').replace('\\n', '\n')
+        }
+    return None
+
 article_data = None
 
 # Attempt 1: GitHub Models Inference API (uses standard GITHUB_TOKEN inside GitHub Actions)
 if GH_TOKEN:
-    print("Attempting generation with GitHub Models (gpt-4o-mini)...")
-    for model in ["gpt-4o-mini", "gpt-4o"]:
+    gh_endpoints = [
+        ("https://models.github.ai/inference/chat/completions", ["openai/gpt-4o-mini", "openai/gpt-4o"]),
+        ("https://models.inference.ai.azure.com/chat/completions", ["gpt-4o-mini", "gpt-4o"])
+    ]
+    for url, models in gh_endpoints:
+        if article_data:
+            break
+        for model in models:
+            try:
+                print(f"Attempting GitHub Models ({model}) at {url}...")
+                resp = requests.post(
+                    url,
+                    headers={
+                        "Authorization": f"Bearer {GH_TOKEN}",
+                        "Content-Type": "application/json"
+                    },
+                    json={
+                        "model": model,
+                        "messages": [
+                            {"role": "system", "content": system_prompt},
+                            {"role": "user", "content": user_prompt}
+                        ],
+                        "temperature": 0.7,
+                        "response_format": {"type": "json_object"}
+                    },
+                    timeout=90
+                )
+                if resp.status_code == 200:
+                    raw_json = resp.json()["choices"][0]["message"]["content"]
+                    article_data = parse_ai_json(raw_json)
+                    if article_data:
+                        print(f"GitHub Models ({model}) generation successful!")
+                        break
+                else:
+                    print(f"GitHub Models ({model}) status: {resp.status_code} - {resp.text[:120]}")
+            except Exception as e:
+                print(f"GitHub Models ({model}) error: {e}")
+
+# Attempt 2: Pollinations AI (100% Free, No token required)
+if not article_data:
+    for attempt in range(1, 3):
+        print(f"Attempting Pollinations AI generation (try {attempt}/2)...")
         try:
-            resp = requests.post(
-                "https://models.inference.ai.azure.com/chat/completions",
-                headers={
-                    "Authorization": f"Bearer {GH_TOKEN}",
-                    "Content-Type": "application/json"
-                },
+            poll_res = requests.post(
+                "https://text.pollinations.ai/openai",
+                headers={"Content-Type": "application/json"},
                 json={
-                    "model": model,
+                    "model": "openai",
                     "messages": [
                         {"role": "system", "content": system_prompt},
                         {"role": "user", "content": user_prompt}
                     ],
                     "temperature": 0.7,
-                    "response_format": {"type": "json_object"}
+                    "jsonMode": True
                 },
                 timeout=90
             )
-            if resp.status_code == 200:
-                raw_json = resp.json()["choices"][0]["message"]["content"].strip()
-                article_data = json.loads(raw_json)
-                print(f"GitHub Models ({model}) generation successful!")
-                break
-            else:
-                print(f"GitHub Models ({model}) status: {resp.status_code} - {resp.text[:120]}")
+            if poll_res.status_code == 200:
+                content_str = poll_res.json()["choices"][0]["message"]["content"]
+                article_data = parse_ai_json(content_str)
+                if article_data:
+                    print("Pollinations AI generation successful!")
+                    break
         except Exception as e:
-            print(f"GitHub Models ({model}) error: {e}")
-
-# Attempt 2: Pollinations AI (100% Free, No token required)
-if not article_data:
-    print("Attempting generation with Pollinations AI (100% Free, No Token)...")
-    try:
-        poll_res = requests.post(
-            "https://text.pollinations.ai/openai",
-            headers={"Content-Type": "application/json"},
-            json={
-                "model": "openai",
-                "messages": [
-                    {"role": "system", "content": system_prompt},
-                    {"role": "user", "content": user_prompt}
-                ],
-                "temperature": 0.7,
-                "jsonMode": True
-            },
-            timeout=90
-        )
-        if poll_res.status_code == 200:
-            content_str = poll_res.json()["choices"][0]["message"]["content"].strip()
-            # Clean markdown formatting if present
-            content_str = re.sub(r"^```json\s*", "", content_str)
-            content_str = re.sub(r"^```\s*", "", content_str)
-            content_str = re.sub(r"\s*```$", "", content_str).strip()
-            article_data = json.loads(content_str)
-            print("Pollinations AI generation successful!")
-    except Exception as e:
-        print(f"Pollinations AI error: {e}")
+            print(f"Pollinations AI error: {e}")
+        time.sleep(2)
 
 if not article_data or not article_data.get("content"):
     print("Error: Failed to generate article from all free AI providers.")
