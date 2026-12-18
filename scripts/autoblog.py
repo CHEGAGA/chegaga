@@ -17,6 +17,9 @@ SITEMAP_FILE = os.path.join(BASE_DIR, "sitemap.xml")
 LLMS_FULL_FILE = os.path.join(BASE_DIR, "llms-full.txt")
 
 GH_TOKEN = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN", "")
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "").strip()
+POLLINATIONS_API_KEY = os.environ.get("POLLINATIONS_API_KEY", "").strip()
 EVENT_NAME = os.environ.get("GITHUB_EVENT_NAME", "manual")
 
 # Enforce strictly 1 post per day on scheduled runs
@@ -230,12 +233,68 @@ def parse_ai_json(raw_text):
 
 article_data = None
 
-# Attempt 1: Pollinations Gen API (100% Free, No API Key Required)
+# Attempt 1: Google Gemini Free Tier (if GEMINI_API_KEY is set)
+if GEMINI_API_KEY and not article_data:
+    for g_model in ["gemini-flash-latest", "gemini-flash-lite-latest", "gemini-3-flash-preview"]:
+        print(f"Attempting Google Gemini ({g_model})...")
+        try:
+            g_res = requests.post(
+                f"https://generativelanguage.googleapis.com/v1beta/models/{g_model}:generateContent?key={GEMINI_API_KEY}",
+                headers={"Content-Type": "application/json"},
+                json={
+                    "contents": [{"parts": [{"text": f"{system_prompt}\n\n{user_prompt}"}]}],
+                    "generationConfig": {"temperature": 0.7, "responseMimeType": "application/json"}
+                },
+                timeout=90
+            )
+            if g_res.status_code == 200:
+                raw_txt = g_res.json()["candidates"][0]["content"]["parts"][0]["text"]
+                article_data = parse_ai_json(raw_txt)
+                if article_data:
+                    print(f"Google Gemini ({g_model}) generation successful!")
+                    break
+            else:
+                print(f"Gemini ({g_model}) status: {g_res.status_code} - {g_res.text[:150]}")
+        except Exception as e:
+            print(f"Gemini ({g_model}) error: {e}")
+
+# Attempt 2: Groq Free Tier (if GROQ_API_KEY is set)
+if GROQ_API_KEY and not article_data:
+    print("Attempting Groq (llama-3.3-70b-versatile)...")
+    try:
+        gr_res = requests.post(
+            "https://api.groq.com/openai/v1/chat/completions",
+            headers={"Authorization": f"Bearer {GROQ_API_KEY}", "Content-Type": "application/json"},
+            json={
+                "model": "llama-3.3-70b-versatile",
+                "messages": [
+                    {"role": "system", "content": system_prompt},
+                    {"role": "user", "content": user_prompt}
+                ],
+                "temperature": 0.7,
+                "response_format": {"type": "json_object"}
+            },
+            timeout=90
+        )
+        if gr_res.status_code == 200:
+            article_data = parse_ai_json(gr_res.json()["choices"][0]["message"]["content"])
+            if article_data:
+                print("Groq generation successful!")
+        else:
+            print(f"Groq status: {gr_res.status_code} - {gr_res.text[:150]}")
+    except Exception as e:
+        print(f"Groq error: {e}")
+
+# Attempt 3: Pollinations Gen API (uses POLLINATIONS_API_KEY if set, or anonymous where allowed)
 gen_models = [
     "openai/gpt-5.4-nano",
     "mistralai/mistral-large-4",
     "deepseek/deepseek-v4.1-flash-1017"
 ]
+poll_headers = {"Content-Type": "application/json"}
+if POLLINATIONS_API_KEY:
+    poll_headers["Authorization"] = f"Bearer {POLLINATIONS_API_KEY}"
+
 for model in gen_models:
     if article_data:
         break
@@ -243,7 +302,7 @@ for model in gen_models:
     try:
         poll_res = requests.post(
             "https://gen.pollinations.ai/v1/chat/completions",
-            headers={"Content-Type": "application/json"},
+            headers=poll_headers,
             json={
                 "model": model,
                 "messages": [
