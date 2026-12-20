@@ -233,9 +233,31 @@ def parse_ai_json(raw_text):
 
 article_data = None
 
-# Attempt 1: Google Gemini Free Tier (if GEMINI_API_KEY is set)
+# Attempt 1: Google Gemini Free Tier with automatic active-model discovery
 if GEMINI_API_KEY and not article_data:
-    for g_model in ["gemini-flash-latest", "gemini-flash-lite-latest", "gemini-3-flash-preview"]:
+    gemini_models = ["gemini-flash-latest", "gemini-flash-lite-latest", "gemini-3-flash-preview"]
+    try:
+        m_res = requests.get(
+            f"https://generativelanguage.googleapis.com/v1beta/models?key={GEMINI_API_KEY}",
+            timeout=15
+        )
+        if m_res.status_code == 200:
+            discovered = [
+                m["name"].replace("models/", "")
+                for m in m_res.json().get("models", [])
+                if "generateContent" in m.get("supportedGenerationMethods", [])
+                and "flash" in m["name"].lower()
+                and "tts" not in m["name"].lower()
+                and "image" not in m["name"].lower()
+            ]
+            if discovered:
+                # Prefer *-latest aliases first, then newest discovered flash models
+                prioritized = [m for m in discovered if "latest" in m] + [m for m in discovered if "latest" not in m]
+                gemini_models = prioritized[:5]
+    except Exception as e:
+        print(f"Gemini model discovery note: {e}")
+
+    for g_model in gemini_models:
         print(f"Attempting Google Gemini ({g_model})...")
         try:
             g_res = requests.post(
@@ -258,32 +280,51 @@ if GEMINI_API_KEY and not article_data:
         except Exception as e:
             print(f"Gemini ({g_model}) error: {e}")
 
-# Attempt 2: Groq Free Tier (if GROQ_API_KEY is set)
+# Attempt 2: Groq Free Tier with automatic active-model discovery
 if GROQ_API_KEY and not article_data:
-    print("Attempting Groq (llama-3.3-70b-versatile)...")
+    groq_models = ["llama-3.3-70b-versatile", "llama-3.1-8b-instant"]
     try:
-        gr_res = requests.post(
-            "https://api.groq.com/openai/v1/chat/completions",
-            headers={"Authorization": f"Bearer {GROQ_API_KEY}", "Content-Type": "application/json"},
-            json={
-                "model": "llama-3.3-70b-versatile",
-                "messages": [
-                    {"role": "system", "content": system_prompt},
-                    {"role": "user", "content": user_prompt}
-                ],
-                "temperature": 0.7,
-                "response_format": {"type": "json_object"}
-            },
-            timeout=90
+        gm_res = requests.get(
+            "https://api.groq.com/openai/v1/models",
+            headers={"Authorization": f"Bearer {GROQ_API_KEY}"},
+            timeout=15
         )
-        if gr_res.status_code == 200:
-            article_data = parse_ai_json(gr_res.json()["choices"][0]["message"]["content"])
-            if article_data:
-                print("Groq generation successful!")
-        else:
-            print(f"Groq status: {gr_res.status_code} - {gr_res.text[:150]}")
+        if gm_res.status_code == 200:
+            g_disc = [
+                m["id"] for m in gm_res.json().get("data", [])
+                if "llama" in m["id"].lower() and "guard" not in m["id"].lower() and "whisper" not in m["id"].lower()
+            ]
+            if g_disc:
+                groq_models = sorted(g_disc, reverse=True)[:4]
     except Exception as e:
-        print(f"Groq error: {e}")
+        print(f"Groq model discovery note: {e}")
+
+    for groq_model in groq_models:
+        print(f"Attempting Groq ({groq_model})...")
+        try:
+            gr_res = requests.post(
+                "https://api.groq.com/openai/v1/chat/completions",
+                headers={"Authorization": f"Bearer {GROQ_API_KEY}", "Content-Type": "application/json"},
+                json={
+                    "model": groq_model,
+                    "messages": [
+                        {"role": "system", "content": system_prompt},
+                        {"role": "user", "content": user_prompt}
+                    ],
+                    "temperature": 0.7,
+                    "response_format": {"type": "json_object"}
+                },
+                timeout=90
+            )
+            if gr_res.status_code == 200:
+                article_data = parse_ai_json(gr_res.json()["choices"][0]["message"]["content"])
+                if article_data:
+                    print(f"Groq ({groq_model}) generation successful!")
+                    break
+            else:
+                print(f"Groq ({groq_model}) status: {gr_res.status_code} - {gr_res.text[:150]}")
+        except Exception as e:
+            print(f"Groq ({groq_model}) error: {e}")
 
 # Attempt 3: Pollinations Gen API (uses POLLINATIONS_API_KEY if set, or anonymous where allowed)
 gen_models = [

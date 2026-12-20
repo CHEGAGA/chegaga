@@ -1,0 +1,9 @@
+.git/
+.github/
+scripts/
+topics.txt
+used_topics.txt
+used_images.json
+requirements.txt
+contact.php
+*.md
