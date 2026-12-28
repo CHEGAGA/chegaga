@@ -73,7 +73,7 @@
       trackEvent("whatsapp_click", {
         event_category: "lead",
         source: "booking_form",
-        link_url: "https://wa.me/212699374176",
+        link_url: "https://wa.me/212615396800",
         link_text: "Booking Form Submit",
         page_path: window.location.pathname
       });
