@@ -379,6 +379,66 @@ function initGalleryLightbox() {
    ========================================== */
 const blogArticles = [
   {
+    id: "de-marrakech-a-erg-chegaga-le-guide-ultime-de-l-itineraire-e",
+    title: "De Marrakech à Erg Chegaga : Le Guide Ultime de l'Itinéraire en 4x4",
+    tag: "Aventure 4x4",
+    date: "Déc 2026",
+    image: "images/tour-foum-zguid.jpg",
+    snippet: "Partez de Marrakech pour traverser l'Atlas et rejoindre l'immensité sauvage d'Erg Chegaga en 4x4. Le guide ultime pour un voyage authentique au Maroc.",
+    content: `
+<div class="p-4 mb-6 bg-desert-sand/40 border-l-4 border-desert-terracotta rounded-r-xl"><strong>En Bref :</strong> L'itinéraire de Marrakech à Erg Chegaga en 4x4 est une épopée inoubliable de plusieurs jours. Vous franchirez les sommets du Haut Atlas, la vallée du Drâa et ses palmeraies, avant d'atteindre les plus hautes dunes sauvages du Sahara marocain, loin du tourisme de masse.</div>
+<p class="mb-4">Rêvez-vous d'abandonner le tumulte de la ville rouge pour vous enfoncer dans le silence majestueux du grand désert marocain ? Le voyage de Marrakech vers l'erg de Chegaga est bien plus qu'un simple transfert : c'est une transition progressive vers un autre monde, une lente métamorphose des paysages qui passe par la roche, la verdure des oasis et enfin l'océan de sable doré.</p>
+<p class="mb-4">Chez <strong>Erg Chegaga Desert Tours</strong>, basé aux portes du désert à M'hamid El Ghizlane, nous concevons chaque voyage comme une immersion respectueuse et poétique. Contrairement à des destinations plus urbanisées comme Merzouga, Chegaga conserve cette âme nomade intacte, sans pylônes électriques ni complexes hôteliers en béton. Ici, seules les étoiles et les dunes de 300 mètres de haut dessinent l'horizon.</p>
+
+<h4>1. Le franchissement du Haut Atlas et le col de Tizi n'Tichka</h4>
+<p class="mb-4">Votre aventure commence dès les premiers kilomètres à bord de <a href="tours.html" class="text-desert-terracotta underline font-semibold">nos circuits 4x4</a> taillés pour la piste et le confort. La route s'élève rapidement à travers le spectaculaire col de Tizi n'Tichka, culminant à plus de 2 260 mètres d'altitude. Les panoramas sur les montagnes de l'Atlas se succèdent, révélant des villages berbères agrippés aux falaises et des cultures en terrasses sculptées par les générations passées.</p>
+<ul class="list-disc pl-5 mb-4 space-y-2 text-desert-stone/85">
+  <li>Arrêt photo panoramique au sommet du Tizi n'Tichka.</li>
+  <li>Découverte de la célèbre kasbah de Telouet, ancienne résidence du Pacha Glaoui.</li>
+  <li>Immersion historique dans la mythique kasbah d'Aït Ben Haddou, classée à l'UNESCO.</li>
+</ul>
+<p class="mb-4">Après avoir traversé Ouarzazate, la porte du grand sud, la route descend vers la fascinante vallée du Drâa, le plus long fleuve du Maroc, bordé par des millions de palmiers dattiers et d'antiques ksours en pisé.</p>
+
+<h4>2. De Zagora à M'hamid El Ghizlane : Le dernier avant-poste</h4>
+<p class="mb-4">En poursuivant vers le sud, vous longez la magnifique palmeraie de Zagora avant d'atteindre M'hamid El Ghizlane, le véritable point de départ des pistes sahariennes. C'est ici que la route goudronnée s'arrête net, laissant place à l'immensité minérale du reg et aux premières langues de sable.</p>
+<p class="mb-4">C'est le moment idéal pour s'imprégner de l'hospitalité nomade autour d'un thé à la menthe brûlant. Nos chauffeurs-guides locaux, enfants du désert, connaissent chaque méandre de cette piste légendaire. Ils vous guideront avec une expertise incomparable à travers les paysages lunaires, les lits de rivières asséchés et les immenses plateaux d'acacias tortueux.</p>
+
+<h4>3. La traversée du Lac Iriki et l'arrivée à Erg Chegaga</h4>
+<p class="mb-4">L'une des étapes les plus saisissantes de cet itinéraire en 4x4 est la traversée de l'ancien lac asséché d'Iriki, un parc national aux paysages de steppes et de mirages spectaculaires. Sur cette immense étendue plane, vous ressentirez toute la puissance de la liberté saharienne avant de voir surgir à l'horizon les immenses cordons dunaire d'Erg Chegaga.</p>
+<p class="mb-4">Culminant à près de 300 mètres de hauteur sur une trentaine de kilomètres, ces dunes massives offrent un spectacle saisissant au coucher du soleil. Vous rejoindrez <a href="camp.html" class="text-desert-terracotta underline font-semibold">notre bivouac de luxe</a>, parfaitement intégré dans l'environnement naturel, où le raffinement des tentes traditionnelles s'associe au confort moderne.</p>
+
+<h4>4. Vivre l'expérience nomade et les activités sahariennes</h4>
+<p class="mb-4">Une fois installé au cœur du désert, le temps semble suspendu. Profitez de <a href="activities.html" class="text-desert-terracotta underline font-semibold">nos activités sahariennes</a> pour vivre le Sahara à votre rythme :</p>
+<ul class="list-disc pl-5 mb-4 space-y-2 text-desert-stone/85">
+  <li><strong>Randonnée chamelière :</strong> Marchez au pas lent des dromadaires sur les crêtes dorées.</li>
+  <li><strong>Sandboard :</strong> Glissez le long des pentes vertigineuses des plus hautes dunes.</li>
+  <li><strong>Soirée autour du feu :</strong> Écoutez les chants traditionnels gnaouas et berbères sous une voûte céleste d'une pureté absolue, loin de toute pollution lumineuse.</li>
+</ul>
+<p class="mb-4">Chez Erg Chegaga Desert Tours, nous refusons les tarifs standardisés impersonnels. Chaque voyage est unique et conçu sur-mesure selon vos envies, la composition de votre groupe et la durée de votre séjour. Pour connaître nos disponibilités et obtenir une proposition personnalisée, contactez notre équipe directement sur WhatsApp.</p>
+
+<h4>Questions Fréquentes (FAQ)</h4>
+<p class="mb-4"><strong>Q : Combien de jours faut-il prévoir pour l'itinéraire de Marrakech à Erg Chegaga ?</strong><br>R : Nous recommandons un minimum de 3 jours et 2 nuits pour savourer pleinement le trajet à travers l'Atlas, la vallée du Drâa et profiter d'une nuit magique au cœur des grandes dunes de Chegaga sans précipitation.</p>
+<p class="mb-4"><strong>Q : Le 4x4 est-il indispensable pour aller à Erg Chegaga ?</strong><br>R : Absolument. Les 60 derniers kilomètres reliant M'hamid El Ghizlane aux dunes de Chegaga se font uniquement par des pistes sablonneuses et caillouteuses. Un véhicule classique ne peut pas s'y aventurer.</p>
+<p class="mb-4"><strong>Q : Comment réserver mon voyage et connaître les tarifs ?</strong><br>R : Nos prestations sont entièrement sur-mesure. Il n'y a pas de prix fixe : contactez-nous directement via notre bouton WhatsApp pour discuter de votre projet et recevoir un devis personnalisé selon vos attentes.</p>
+      <div class="mt-8 p-6 bg-desert-sand/30 rounded-2xl border border-desert-sand/70 space-y-3">
+        <h5 class="font-heading font-extrabold text-lg text-desert-stone">Envie de Vivre l'Expérience d'Erg Chegaga ?</h5>
+        <p class="text-xs sm:text-sm text-desert-stone/80">Nos guides nomades locaux organisent votre aventure sur-mesure au départ de M'hamid, Zagora, Ouarzazate ou Marrakech. Bivouac de luxe, méharée et traversée 4x4.</p>
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a href="tours.html" class="px-5 py-2.5 bg-desert-terracotta hover:bg-desert-ochre text-white text-xs font-bold uppercase tracking-wider rounded-xl transition-colors">
+            Voir Nos Circuits 4x4
+          </a>
+          <a href="camp.html" class="px-5 py-2.5 bg-desert-stone hover:bg-desert-terracotta text-white text-xs font-bold uppercase tracking-wider rounded-xl transition-colors">
+            Découvrir le Bivouac
+          </a>
+          <a href="https://wa.me/212615396800?text=Bonjour%20!%20J'ai%20lu%20votre%20article%20'De Marrakech à Erg Chegaga : Le Guide Ultime de l'Itinéraire en 4x4'%20et%20je%20souhaite%20obtenir%20un%20devis." target="_blank" class="px-5 py-2.5 bg-desert-whatsapp hover:bg-green-600 text-white text-xs font-bold uppercase tracking-wider rounded-xl transition-colors flex items-center gap-1.5">
+            <i class="fab fa-whatsapp"></i> Réserver sur WhatsApp
+          </a>
+        </div>
+      </div>
+
+    `
+  },
+  {
     id: "meharee-a-dos-de-dromadaire-a-erg-chegaga-coucher-de-soleil-",
     title: "Méharée à Dos de Dromadaire à Erg Chegaga : Coucher de Soleil et Magie Saharienne",
     tag: "Guide Nomade",
