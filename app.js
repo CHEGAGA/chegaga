@@ -379,6 +379,70 @@ function initGalleryLightbox() {
    ========================================== */
 const blogArticles = [
   {
+    id: "les-dunes-de-300-metres-d-erg-chegaga-les-plus-hautes-mervei",
+    title: "Les Dunes de 300 Mètres d'Erg Chegaga : Les Plus Hautes Merveilles de Sable du Maroc",
+    tag: "Aventure 4x4",
+    date: "Déc 2026",
+    image: "garoly/photo_5902144165997383478_y.jpg",
+    snippet: "Partez à la découverte des dunes géantes d'Erg Chegaga au Maroc. Vivez l'immensité du désert, le silence du Sahara et une nuit en bivouac authentique.",
+    content: `
+<div class="p-4 mb-6 bg-desert-sand/40 border-l-4 border-desert-terracotta rounded-r-xl"><strong>En Bref :</strong> Culminant à plus de 300 mètres de hauteur sur 40 kilomètres de long, l'erg Chegaga offre l'expérience saharienne la plus sauvage et préservée du Maroc. Accessible uniquement en 4x4 depuis M'hamid El Ghizlane, ce grand désert de dunes dorées promet une immersion nomade hors du temps.</div>
+
+<p class="mb-4">Bienvenue dans le véritable cœur battant du Grand Sud marocain. Lorsque l'on évoque le Sahara dans sa dimension la plus brute, la plus poétique et la plus authentique, une image s'impose immédiatement : celle des vagues dorées d'<strong>Erg Chegaga</strong> s'étendant à perte de vue. Contrairement aux zones plus urbanisées, cet océan de sable isolé préserve jalousement son secret. Ici, les dunes s'élancent vers le ciel pour atteindre des hauteurs vertigineuses frôlant les 300 mètres. En tant que guides nomades, nous vous invitons à lever l'ancre et à quitter les sentiers battus pour comprendre pourquoi ces sommets de sable fascinent les voyageurs du monde entier depuis des générations.</p>
+
+<p class="mb-4">Pour appréhender toute la beauté de cette merveille géologique, nos voyageurs optent généralement pour <a href="tours.html" class="text-desert-terracotta underline font-semibold">nos circuits 4x4</a> conçus sur mesure. La traversée des paysages arides, de la hamada pierreuse et du lit asséché du Drâa offre un prélude spectaculaire avant d'atteindre le royaume du silence. L'ascension de ces géants de sable au coucher du soleil est une véritable communion avec la nature, où le temps semble suspendu.</p>
+
+<h4>1. La Géographie Majestueuse des Dunes d'Erg Chegaga</h4>
+<p class="mb-4">L'erg Chegaga n'est pas un simple amas de sable ; c'est un massif dunaire monumental d'environ 40 kilomètres de long sur 15 kilomètres de large. Cerné par l'oued Drâa et les montagnes lointaines de l'Atlas, il forme un écosystème à la fois minéral et vivant. Les vents dominants sculptent inlassablement les crêtes, créant des courbes d'une pureté absolue qui changent de couleur à chaque heure de la journée.</p>
+<p class="mb-4">Les caractéristiques uniques de ce relief comprennent :</p>
+<ul class="list-disc pl-5 mb-4 space-y-2 text-desert-stone/85">
+  <li><strong>Des sommets culminant à 300 mètres :</strong> Offrant un point de vue panoramique inégalé sur l'immensité du Sahara marocain.</li>
+  <li><strong>Un isolement géographique total :</strong> Situé à environ 60 kilomètres de la route goudronnée la plus proche, garantissant une paix absolue.</li>
+  <li><strong>Une palette chromatique changeante :</strong> Du ocre lumineux le matin au pourpre flamboyant au crépuscule.</li>
+  <li><strong>Une faune et une flore discrètes :</strong> Des tamaris résistants, des traces de fennecs et de geckos au petit matin.</li>
+</ul>
+
+<h4>2. L'Immersion Nomade : Vivre au Rythme du Grand Erg</h4>
+<p class="mb-4">Le véritable luxe à Erg Chegaga réside dans la simplicité et la profondeur de l'expérience humaine. Vivre le désert avec les nomades locaux, c'est apprendre à écouter le silence. Le soir venu, autour d'un feu de camp crépitant, le thé à la menthe rituel se partage au son des chants traditionnels rythmés par les percussions en terre cuite. La voûte céleste, totalement exempte de pollution lumineuse, se dévoile alors dans toute sa splendeur, transformant chaque nuit en un planétarium naturel infini.</p>
+<p class="mb-4">Pour prolonger cette magie sans renoncer au confort, <a href="camp.html" class="text-desert-terracotta underline font-semibold">notre bivouac de luxe</a> marie harmonieusement l'art de vivre bédouine et des prestations haut de gamme. Sous des tentes spacieuses, décorées avec soin dans les traditions locales, le repos est absolu après une journée d'exploration.</p>
+
+<h4>3. Aventures et Sensations au Cœur des Dunes Géantes</h4>
+<p class="mb-4">Dompter ces montagnes de sable de 300 mètres invite naturellement à l'action et à la contemplation active. Que vous soyez amateur de sensations fortes ou en quête de méditation, le désert s'adapte à vos envies. Nos guides passionnés vous accompagnent pour explorer les moindres recoins de cette mer de sable à travers <a href="activities.html" class="text-desert-terracotta underline font-semibold">nos activités sahariennes</a>.</p>
+<p class="mb-4">Parmi les expériences phares à ne pas manquer lors de votre séjour :</p>
+<ul class="list-disc pl-5 mb-4 space-y-2 text-desert-stone/85">
+  <li><strong>L'ascension des plus hautes dunes :</strong> Grimpez au sommet des crêtes de 300 mètres pour assister à un lever ou un coucher de soleil époustouflant.</li>
+  <li><strong>La randonnée à dos de dromaque :</strong> Avancez au rythme paisible des caravanes d'autrefois à travers les vallées de sable.</li>
+  <li><strong>Le sandboard :</strong> Glissez sur les pentes vertigineuses des dunes pour faire le plein d'adrénaline.</li>
+  <li><strong>Les balades en quad ou buggy :</strong> Pour les passionnés de pilotage désireux de sillonner les pistes sablonneuses.</li>
+</ul>
+
+<h4>4. Comment Préparer Votre Voyage vers Erg Chegaga ?</h4>
+<p class="mb-4">Rejoindre les dunes de 300 mètres d'Erg Chegaga demande une certaine préparation logistique, car les derniers kilomètres s'effectuent obligatoirement hors-piste à travers le reg rocailleux et le lac Iriki asséché. C'est pourquoi un voyage s'organise avec des experts locaux basés directement à M'hamid El Ghizlane ou Zagora, connaissant chaque dune et chaque piste par cœur.</p>
+<p class="mb-4">Aucun tarif standard ne peut refléter la richesse d'une telle expédition sur mesure. Chaque voyage est unique, façonné selon vos envies, la durée de votre séjour et le type d'hébergement souhaité. Pour obtenir une proposition personnalisée et discuter directement de votre projet de voyage, contactez notre équipe nomade dès aujourd'hui sur WhatsApp.</p>
+
+<h4>Questions Fréquentes (FAQ)</h4>
+<p class="mb-4"><strong>Quelle est la hauteur exacte des dunes d'Erg Chegaga ?</strong><br>Les plus hautes dunes de l'erg Chegaga culminent à environ 300 mètres de hauteur, ce qui en fait les plus hautes et les plus impressionnantes du sud du Maroc.</p>
+<p class="mb-4"><strong>Comment accède-t-on aux dunes d'Erg Chegaga ?</strong><br>L'accès se fait exclusivement en véhicule 4x4 tout-terrain depuis le village de M'hamid El Ghizlane ou depuis Foum Zguid en traversant le lac Iriki, accompagnés par des chauffeurs expérimentés.</p>
+<p class="mb-4"><strong>Quels sont les tarifs pour un séjour à Erg Chegaga ?</strong><br>Nos tarifs sont entièrement personnalisés selon vos attentes, la durée de votre circuit et vos choix d'hébergement. Contactez-nous directement sur WhatsApp pour recevoir votre devis Sur Demande.</p>
+      <div class="mt-8 p-6 bg-desert-sand/30 rounded-2xl border border-desert-sand/70 space-y-3">
+        <h5 class="font-heading font-extrabold text-lg text-desert-stone">Envie de Vivre l'Expérience d'Erg Chegaga ?</h5>
+        <p class="text-xs sm:text-sm text-desert-stone/80">Nos guides nomades locaux organisent votre aventure sur-mesure au départ de M'hamid, Zagora, Ouarzazate ou Marrakech. Bivouac de luxe, méharée et traversée 4x4.</p>
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a href="tours.html" class="px-5 py-2.5 bg-desert-terracotta hover:bg-desert-ochre text-white text-xs font-bold uppercase tracking-wider rounded-xl transition-colors">
+            Voir Nos Circuits 4x4
+          </a>
+          <a href="camp.html" class="px-5 py-2.5 bg-desert-stone hover:bg-desert-terracotta text-white text-xs font-bold uppercase tracking-wider rounded-xl transition-colors">
+            Découvrir le Bivouac
+          </a>
+          <a href="https://wa.me/212615396800?text=Bonjour%20!%20J'ai%20lu%20votre%20article%20'Les Dunes de 300 Mètres d'Erg Chegaga : Les Plus Hautes Merveilles de Sable du Maroc'%20et%20je%20souhaite%20obtenir%20un%20devis." target="_blank" class="px-5 py-2.5 bg-desert-whatsapp hover:bg-green-600 text-white text-xs font-bold uppercase tracking-wider rounded-xl transition-colors flex items-center gap-1.5">
+            <i class="fab fa-whatsapp"></i> Réserver sur WhatsApp
+          </a>
+        </div>
+      </div>
+
+    `
+  },
+  {
     id: "pourquoi-choisir-erg-chegaga-plutot-que-merzouga-le-guide-de",
     title: "Pourquoi Choisir Erg Chegaga Plutôt que Merzouga : Le Guide de l'Expérience Désert Authentique",
     tag: "Guide Nomade",
