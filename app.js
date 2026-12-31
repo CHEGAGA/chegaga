@@ -379,6 +379,65 @@ function initGalleryLightbox() {
    ========================================== */
 const blogArticles = [
   {
+    id: "sandboarding-a-erg-chegaga-conseils-pour-surfer-sur-les-gran",
+    title: "Sandboarding à Erg Chegaga : Conseils pour Surfer sur les Grandes Pentes de Sable",
+    tag: "Aventure 4x4",
+    date: "Déc 2026",
+    image: "images/sandboarding-dunes.jpg",
+    snippet: "Vivez l'expérience ultime du sandboarding à Erg Chegaga. Conseils d'experts, techniques de glisse et sensations fortes sur des dunes de 300 mètres.",
+    content: `
+<div class="p-4 mb-6 bg-desert-sand/40 border-l-4 border-desert-terracotta rounded-r-xl"><strong>En Bref :</strong> Le sandboarding à Erg Chegaga offre une aventure inoubliable sur les plus hautes dunes du Maroc. Culminant à 300 mètres de hauteur, ce géant de sable séduit les amateurs de glisse en quête d'émotions. Préparez votre session avec nos conseils de nomades et <a href="activities.html" class="text-desert-terracotta underline font-semibold">nos activités sahariennes</a> inoubliables.</div>
+<p class="mb-4">Au cœur du Grand Erg du Sud marocain, loin de l'agitation moderne, le désert d'Erg Chegaga se dresse comme un sanctuaire de paix et de démesure. Ses vagues de sable doré s'étendent à perte de vue, sculptées par le vent du Sahara. Parmi les nombreuses aventures que réserve ce territoire sauvage, le sandboarding occupe une place de choix pour les voyageurs en quête d'adrénaline et de communion avec la nature. Glisser sur ces pentes vertigineuses, dont certaines atteignent près de 300 mètres de hauteur, procure un sentiment de liberté absolue. Pour vivre cette expérience mémorable dans les meilleures conditions, une bonne préparation s'impose.</p>
+<p class="mb-4">Pratiquer le surf sur sable demande un certain respect pour l'environnement saharien et une maîtrise des techniques de base. Que vous soyez débutant ou rider aguerri, chaque dune d'Erg Chegaga offre un terrain de jeu unique et infini. En choisissant de partir à l'aventure avec <a href="tours.html" class="text-desert-terracotta underline font-semibold">nos circuits 4x4</a>, vous accédez aux spots les plus secrets et préservés du désert, loin des sentiers battus traditionnels.</p>
+
+<h4>1. Choisir le bon équipement et préparer sa planche</h4>
+<p class="mb-4">Le choix du matériel est primordial pour réussir sa descente sur le sable du désert. Contrairement à la neige, le sable offre une résistance spécifique qui nécessite des planches adaptées. Les snowboards classiques ou les planches de sandboard spécifiques dotées d'une semelle cirée permettent une glisse optimale.</p>
+<ul class="list-disc pl-5 mb-4 space-y-2 text-desert-stone/85">
+  <li><strong>La semelle de la planche :</strong> Utilisez de la cire spéciale ou de la cire pour le sable chaud afin de réduire les frottements.</li>
+  <li><strong>Les fixations :</strong> Assurez-vous qu'elles soient bien ajustées à vos chaussures pour éviter les entorses lors des chutes dans le sable mou.</li>
+  <li><strong>Le port du casque et des lunettes :</strong> Indispensable pour se protéger du vent, du soleil et des projections de sable pendant la descente.</li>
+</ul>
+<p class="mb-4">Lorsque vous séjournez dans notre campement, profitez de <a href="camp.html" class="text-desert-terracotta underline font-semibold">notre bivouac de luxe</a> pour entretenir votre matériel et vous reposer entre deux sessions de glisse endiablées.</p>
+
+<h4>2. Apprivoiser les géants de sable : dompter les 300 mètres de dunes</h4>
+<p class="mb-4">Erg Chegaga est célèbre pour la hauteur monumentale de ses cordons dunaires. Affronter une pente de 300 mètres demande autant d'effort physique que de courage. La première étape consiste à grimper la dune à pied, un exercice d'endurance où chaque pas dans le sable chaud sollicite les muscles profonds. C'est aussi l'occasion de contempler les nuances changeantes du paysage saharien, qui virent au terracotta flamboyant à l'approche du crépuscule.</p>
+<p class="mb-4">Une fois au sommet, prenez le temps d'observer la pente et de choisir votre trajectoire. Le silence majestueux du désert cède alors la place à l'excitation de la descente. Gardez votre centre de gravité bas, fléchissez les genoux et laissez-vous porter par la gravité le long de cette immense mer de sable.</p>
+
+<h4>3. Le timing idéal : la magie du lever et du coucher du soleil</h4>
+<p class="mb-4">Dans le Sahara, la gestion de la température est cruciale pour apprécier pleinement les activités extérieures. Le sandboarding se pratique idéalement à deux moments précis de la journée :</p>
+<ul class="list-disc pl-5 mb-4 space-y-2 text-desert-stone/85">
+  <li><strong>Tôt le matin :</strong> Le sable est encore frais, l'air est vivifiant et la lumière dorée de l'aube sublime les paysages de l'erg.</li>
+  <li><strong>En fin d'après-midi :</strong> Juste avant le coucher du soleil, la chaleur diminue et les ombres s'allongent, créant un décor féerique pour vos descentes en haut des dunes.</li>
+</ul>
+<p class="mb-4">Évitez absolument les heures les plus chaudes de la journée, entre midi et seize heures, où la réverbération du soleil sur le sable s'avère particulièrement intense.</p>
+
+<h4>4. Conseils de sécurité et respect de l'environnement nomade</h4>
+<p class="mb-4">Le désert d'Erg Chegaga est un écosystème fragile et préservé. Le pratiquer, c'est aussi apprendre à le respecter. Veillez à toujours emporter vos déchets, à respecter la quiétude de la faune locale et à écouter les précieux conseils de nos guides nomades qui connaissent chaque recoin de ces pistes sablonneuses.</p>
+<p class="mb-4">Pensez à vous hydrater régulièrement, car l'effort conjugué à la chaleur sèche du désert provoque une déshydratation rapide. Protégez votre peau avec de la crème solaire et portez des vêtements amples et légers en coton ou en lin.</p>
+
+<h4>Questions Fréquentes (FAQ)</h4>
+<p class="mb-4"><strong>Faut-il avoir de l'expérience pour faire du sandboarding à Erg Chegaga ?</strong><br>Non, il n'est pas nécessaire d'être un expert en snowboard. Les pentes douces permettent aux débutants de s'initier facilement, tandis que les riders confirmés peuvent s'élancer depuis les sommets des plus hautes dunes.</p>
+<p class="mb-4"><strong>Le matériel de sandboarding est-il fourni lors des excursions ?</strong><br>Oui, les planches et le matériel de glisse adaptés sont mis à votre disposition lors de nos excursions et séjours au bivouac dans le désert d'Erg Chegaga.</p>
+<p class="mb-4"><strong>Comment réserver une excursion incluant du sandboarding ?</strong><br>Nos tarifs et programmes sont entièrement personnalisés selon vos envies. Contactez notre équipe directement sur WhatsApp pour planifier votre aventure sur mesure et obtenir un devis Sur Demande.</p>
+      <div class="mt-8 p-6 bg-desert-sand/30 rounded-2xl border border-desert-sand/70 space-y-3">
+        <h5 class="font-heading font-extrabold text-lg text-desert-stone">Envie de Vivre l'Expérience d'Erg Chegaga ?</h5>
+        <p class="text-xs sm:text-sm text-desert-stone/80">Nos guides nomades locaux organisent votre aventure sur-mesure au départ de M'hamid, Zagora, Ouarzazate ou Marrakech. Bivouac de luxe, méharée et traversée 4x4.</p>
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a href="tours.html" class="px-5 py-2.5 bg-desert-terracotta hover:bg-desert-ochre text-white text-xs font-bold uppercase tracking-wider rounded-xl transition-colors">
+            Voir Nos Circuits 4x4
+          </a>
+          <a href="camp.html" class="px-5 py-2.5 bg-desert-stone hover:bg-desert-terracotta text-white text-xs font-bold uppercase tracking-wider rounded-xl transition-colors">
+            Découvrir le Bivouac
+          </a>
+          <a href="https://wa.me/212615396800?text=Bonjour%20!%20J'ai%20lu%20votre%20article%20'Sandboarding à Erg Chegaga : Conseils pour Surfer sur les Grandes Pentes de Sable'%20et%20je%20souhaite%20obtenir%20un%20devis." target="_blank" class="px-5 py-2.5 bg-desert-whatsapp hover:bg-green-600 text-white text-xs font-bold uppercase tracking-wider rounded-xl transition-colors flex items-center gap-1.5">
+            <i class="fab fa-whatsapp"></i> Réserver sur WhatsApp
+          </a>
+        </div>
+      </div>
+
+    `
+  },
+  {
     id: "observer-la-voie-lactee-a-erg-chegaga-le-sanctuaire-celeste-",
     title: "Observer la Voie Lactée à Erg Chegaga : Le Sanctuaire Céleste Bortle 1",
     tag: "Astronomie & Aventure",
