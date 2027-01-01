@@ -379,6 +379,70 @@ function initGalleryLightbox() {
    ========================================== */
 const blogArticles = [
   {
+    id: "safari-4x4-hors-piste-a-erg-chegaga-aventure-et-adrenaline-s",
+    title: "Safari 4x4 Hors-Piste à Erg Chegaga : Aventure et Adrénaline sur les Pistes",
+    tag: "Aventure 4x4",
+    date: "Jan 2027",
+    image: "images/tour-jbel-bani.jpg",
+    snippet: "Vivez l'adrénaline d'un safari 4x4 hors-piste vers les géantes dunes d'Erg Chegaga. Explorez le vrai Sahara marocain, le Lac Iriki et nos bivouacs.",
+    content: `
+<div class="p-4 mb-6 bg-desert-sand/40 border-l-4 border-desert-terracotta rounded-r-xl"><strong>En Bref :</strong> Le safari 4x4 hors-piste à Erg Chegaga offre une aventure saharienne authentique à travers des paysages lunaires, l'ancien lac Iriki et des dunes culminant à 300 mètres. Préparez-vous à vivre l'adrénaline des pistes sablonneuses avec nos experts locaux, loin du tourisme de masse.</div>
+
+<p class="mb-4">Quitter les sentiers battus pour s'enfoncer dans l'immensité minérale du grand sud marocain est une expérience qui marque à jamais les voyageurs en quête d'authentique. Lorsque l'on évoque le Sahara sauvage, le regard se tourne immanquablement vers l'erg le plus vaste et le plus spectaculaire du royaume : Erg Chegaga. Contrairement aux zones plus urbanisées, ici, le désert conserve son âme brute, ses pistes caillouteuses, ses regs infinis et ses cordons dunaires majestueux qui se dressent comme des vagues de sable figées dans le temps. Embarquer pour une expédition à bord de <a href="tours.html" class="text-desert-terracotta underline font-semibold">nos circuits 4x4</a>, c'est accepter de lâcher prise et de s'abandonner au rythme envoûtant des nomades.</p>
+
+<p class="mb-4">Chez Erg Chegaga Desert Tours, nous considérons que chaque voyageur est unique. C'est pourquoi nous concevons des périples sur-mesure, où l'adrénaline du pilotage sur le sable se marie harmonieusement avec la contemplation silencieuse. L'aventure commence généralement aux portes de M'hamid El Ghizlane, dernier avant-poste de la civilisation, avant que la piste ne prenne le relais et que le réseau mobile ne s'efface pour laisser place au chant du vent sur les dunes.</p>
+
+<h4>1. L'appel du hors-piste : franchir le reg et dompter l'erg</h4>
+<p class="mb-4">Le véritable safari 4x4 commence là où le goudron s'arrête. Le paysage se transforme rapidement en un immense damier de pierres sombres, appelé le reg, avant de céder la place aux premières langues de sable doré. Nos chauffeurs locaux, des nomades nés dans ces immensités, possèdent une lecture du terrain inégalée. Ils négocient les passages délicats avec une aisance déconcertante, faisant vrombir le moteur sur les crêtes sablonneuses.</p>
+<p class="mb-4">Au cours de cette traversée, vous découvrirez :</p>
+<ul class="list-disc pl-5 mb-4 space-y-2 text-desert-stone/85">
+  <li><strong>Des sensations fortes maîtrisées :</strong> Le franchissement des cordons dunaires procure une poussée d'adrénaline mémorable, entre glissades contrôlées et accélérations dans le sable mouvant.</li>
+  <li><strong>Un désert géologiquement diversifié :</strong> Vous passerez des dunes de sable fin aux plateaux désertiques balayés par les vents et parsemés de rares acacias tortueux.</li>
+  <li><strong>La rencontre avec les paysages primordiaux :</strong> L'absence totale de pollution visuelle permet de saisir la véritable dimension de la terre saharienne.</li>
+</ul>
+
+<h4>2. La traversée mystique du Lac Iriki</h4>
+<p class="mb-4">L'un des temps forts incontournables de notre safari 4x4 hors-piste est la traversée de l'ancien lit du Lac Iriki. Ce lac asséché, vaste étendue de glaise craquelée et blanche, offre un décor totalement surréaliste qui rappelle les grands lacs salés américains. C'est ici que se déroulaient autrefois les étapes mythiques du rallye Paris-Dakar.</p>
+<p class="mb-4">Rouler à pleine vitesse sur cette immense surface plane, c'est éprouver un sentiment de liberté absolue, encerclé par des montagnes lointaines aux teintes pourpres. En vous arrêtant au milieu de cette étendue minérale, le silence absolu qui vous enveloppe est d'une pureté rare. C'est également un spot privilégié pour observer des mirages fascinants lorsque la chaleur fait danser l'horizon.</p>
+
+<h4>3. Confort et authenticité : notre bivouac au cœur des dunes</h4>
+<p class="mb-4">Après une journée intense marquée par l'exploration et les secousses exaltantes des pistes, le spectacle grandiose d'Erg Chegaga vous attend. Ses dunes monumentales, culminant à près de 300 mètres de hauteur, s'embrasent sous les rayons flamboyants du soleil couchant, passant de l'ocre doré au rougeoyant le plus profond. C'est le moment idéal pour chausser vos pas dans le sable et grimper au sommet pour un panorama à 360 degrés.</p>
+<p class="mb-4">Pour prolonger la magie de cette journée d'aventure, nous vous invitons à découvrir <a href="camp.html" class="text-desert-terracotta underline font-semibold">notre bivouac de luxe</a>. Alliant le raffinement d'un hébergement nomade traditionnel et le confort moderne, nos tentes spacieuses vous accueillent pour une nuit de repos incomparable. Autour d'un feu de camp crépitant, nos cuisiniers vous prépareront un dîner traditionnel composé d'un tajine fumant et de pain de sable cuit sous les braises, le tout rythmé par les chants envoûtants des tambours gnaouas sous un ciel constellé d'étoiles filantes.</p>
+
+<h4>4. Immersion culturelle et <a href="activities.html" class="text-desert-terracotta underline font-semibold">activités sahariennes</a></h4>
+<p class="mb-4">Un safari 4x4 à Erg Chegaga ne se résume pas à de la vitesse et des paysages spectaculaires ; c'est aussi une porte ouverte sur la culture nomade séculaire. Nos guides se font un plaisir de partager leurs traditions, leur mode de vie résilient et leurs secrets pour survivre dans cet environnement aride.</p>
+<p class="mb-4">Pour compléter votre séjour, plusieurs activités s'offrent à vous :</p>
+<ul class="list-disc pl-5 mb-4 space-y-2 text-desert-stone/85">
+  <li><strong>Randonnée à dos de dromagérer :</strong> Pour vivre la lenteur apaisante des caravanes d'autrefois au cœur des vallées de sable.</li>
+  <li><strong>Sandboard sur les pentes géantes :</strong> Dévalez les 300 mètres de dunes d'Erg Chegaga debout sur une planche pour un maximum de sensations.</li>
+  <li><strong>Observation astronomique :</strong> Profitez de l'absence totale de pollution lumineuse pour contempler la Voie lactée avec une clarté exceptionnelle.</li>
+</ul>
+
+<p class="mb-4">En choisissant Erg Chegaga Desert Tours pour votre prochaine expédition, vous optez pour une expertise locale inégalée et un respect profond de l'écosystème saharien. Nos tarifs sont personnalisés et <strong>Sur Demande</strong> : contactez dès maintenant notre équipe directement sur WhatsApp pour façonner ensemble le voyage de vos rêves au cœur du grand erg marocain.</p>
+
+<h4>Questions Fréquentes (FAQ)</h4>
+<p class="mb-4"><strong>1. Faut-il avoir une condition physique particulière pour faire un safari 4x4 à Erg Chegaga ?</strong><br>Non, le safari est accessible à tous. Les véhicules 4x4 sont robustes et confortables. Toutefois, les pistes étant accidentées, les personnes ayant des problèmes de dos sévères doivent nous en informer à l'avance pour adapter la conduite.</p>
+<p class="mb-4"><strong>2. Combien de temps dure le trajet en 4x4 depuis M'hamid El Ghizlane jusqu'aux dunes d'Erg Chegaga ?</strong><br>Il faut compter environ 2 heures de piste à travers le reg et les paysages désertiques pour parcourir les 60 kilomètres qui séparent M'hamid des géantes dunes de Chegaga, avec des arrêts photos réguliers.</p>
+<p class="mb-4"><strong>3. Comment réserver mon safari 4x4 et connaître les tarifs ?</strong><br>Nos programmes sont entièrement sur-mesure pour s'adapter à vos envies et à la durée de votre séjour. Les prix sont donc <strong>Sur Demande</strong>. Il vous suffit de nous contacter directement via WhatsApp pour obtenir une proposition personnalisée rapidement.</p>
+      <div class="mt-8 p-6 bg-desert-sand/30 rounded-2xl border border-desert-sand/70 space-y-3">
+        <h5 class="font-heading font-extrabold text-lg text-desert-stone">Envie de Vivre l'Expérience d'Erg Chegaga ?</h5>
+        <p class="text-xs sm:text-sm text-desert-stone/80">Nos guides nomades locaux organisent votre aventure sur-mesure au départ de M'hamid, Zagora, Ouarzazate ou Marrakech. Bivouac de luxe, méharée et traversée 4x4.</p>
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a href="tours.html" class="px-5 py-2.5 bg-desert-terracotta hover:bg-desert-ochre text-white text-xs font-bold uppercase tracking-wider rounded-xl transition-colors">
+            Voir Nos Circuits 4x4
+          </a>
+          <a href="camp.html" class="px-5 py-2.5 bg-desert-stone hover:bg-desert-terracotta text-white text-xs font-bold uppercase tracking-wider rounded-xl transition-colors">
+            Découvrir le Bivouac
+          </a>
+          <a href="https://wa.me/212615396800?text=Bonjour%20!%20J'ai%20lu%20votre%20article%20'Safari 4x4 Hors-Piste à Erg Chegaga : Aventure et Adrénaline sur les Pistes'%20et%20je%20souhaite%20obtenir%20un%20devis." target="_blank" class="px-5 py-2.5 bg-desert-whatsapp hover:bg-green-600 text-white text-xs font-bold uppercase tracking-wider rounded-xl transition-colors flex items-center gap-1.5">
+            <i class="fab fa-whatsapp"></i> Réserver sur WhatsApp
+          </a>
+        </div>
+      </div>
+
+    `
+  },
+  {
     id: "sandboarding-a-erg-chegaga-conseils-pour-surfer-sur-les-gran",
     title: "Sandboarding à Erg Chegaga : Conseils pour Surfer sur les Grandes Pentes de Sable",
     tag: "Aventure 4x4",
